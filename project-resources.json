@@ -2,7 +2,7 @@
   "projectName": "RideCheck Thailand",
   "version": "2.1.0-connected",
   "environment": "Production-Ready LocalHQ",
-  "lastUpdated": "2026-12-18T16:25:55.849Z",
+  "lastUpdated": "2026-12-18T20:42:42.151Z",
   "executiveLeader": {
     "title": "ประธานเจ้าหน้าที่บริหาร (CEO)",
     "name": "ท่าน Siridetxh"
@@ -35,12 +35,12 @@
         "health": "PERFECT_HEALTH",
         "latencies": {
           "spatialCacheMs": 0,
-          "googleMapsTileMs": 64,
-          "openStreetMapTileMs": 40,
-          "osrmRoutingApiMs": 1117,
-          "cartoDbVoyagerMs": 99
+          "googleMapsTileMs": 370,
+          "openStreetMapTileMs": 20,
+          "osrmRoutingApiMs": 895,
+          "cartoDbVoyagerMs": 41
         },
-        "lastChecked": "2026-12-18T16:25:55.361Z"
+        "lastChecked": "2026-12-18T20:42:41.702Z"
       },
       "deepLinks": {
         "grab": "https://r.grab.com/travel",
@@ -145,11 +145,11 @@
           "indrive": 20
         }
       },
-      "surgeReason": "ฝนตกนอกชั่วโมงเร่งด่วน (ฝนตกเล็กน้อยถึงปานกลาง (0.33 มม./ชม.) ดีมานด์รถสูง ตัวคูณ 1.25x)",
+      "surgeReason": "ฝนตกนอกชั่วโมงเร่งด่วน (มีละอองฝนโปรยปราย ดีมานด์รถสูง ตัวคูณ 1.25x)",
       "weather": {
-        "condition": "ฝนตกเล็กน้อยถึงปานกลาง (0.33 มม./ชม.)",
-        "rainMm": 0.33,
-        "temperatureC": 26.6,
+        "condition": "มีละอองฝนโปรยปราย",
+        "rainMm": 0.1,
+        "temperatureC": 25.1,
         "city": "Bangkok, Thailand"
       }
     },
@@ -221,7 +221,7 @@
       ],
       "currentSprint": "Sprint 3: Autonomous Continuous-Learning & Self-Driven Organization",
       "teamVelocity": "99.6%",
-      "lastDispatch": "2026-12-18T16:25:54.083Z"
+      "lastDispatch": "2026-12-18T20:42:40.641Z"
     },
     "webdev": {
       "lead": "WebDev UX/UI (ฝ่ายพัฒนา & ออกแบบ UX/UI ต่อเนื่อง 24 ชม.)",
@@ -248,7 +248,7 @@
         "viewportMode": "100dvh & Safe-Area Aware",
         "touchTargetMin": "44px"
       },
-      "lastChecked": "2026-12-18T16:25:55.374Z"
+      "lastChecked": "2026-12-18T20:42:41.715Z"
     },
     "hr": {
       "lead": "คุณเอวา (HR & Training Director / ฝ่ายพัฒนาศักยภาพ AI)",
@@ -284,7 +284,7 @@
         "hr": "Adaptive AI Pedagogy & Continuous Workforce Upskilling Matrix",
         "baron": "Executive QA Synthesis, Precision Auditing & CEO Direct Briefing"
       },
-      "lastBuffTimestamp": "2026-12-18T16:25:54.074Z"
+      "lastBuffTimestamp": "2026-12-18T20:42:40.632Z"
     },
     "bizdev": {
       "lead": "คุณธนพล (BizDevBot / ฝ่ายพันธมิตรธุรกิจ & การสร้างรายได้)",
@@ -340,7 +340,7 @@
       ],
       "systemStatus": "HEALTHY",
       "integrityScore": "100%",
-      "lastIntegrityCheck": "2026-12-18T16:25:55.367Z"
+      "lastIntegrityCheck": "2026-12-18T20:42:41.708Z"
     },
     "sec": {
       "lead": "SecBot (Information Security & Threat Guard)",
@@ -360,7 +360,7 @@
       "leakedSecretsFound": 0,
       "owaspCompliance": "100%_SECURE",
       "antiScrapingProtection": "ACTIVE",
-      "lastAudit": "2026-12-18T16:25:55.844Z"
+      "lastAudit": "2026-12-18T20:42:42.132Z"
     },
     "fin": {
       "lead": "FinBot (FinOps & Quota Optimization Lead)",
@@ -379,7 +379,7 @@
       "estimatedMinutesUsed": 32,
       "quotaRemainingPercent": "98.4%",
       "totalCloudCostThb": "฿0.00",
-      "lastAudit": "2026-12-18T16:25:55.849Z"
+      "lastAudit": "2026-12-18T20:42:42.151Z"
     }
   },
   "learningFlows": [
